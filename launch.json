@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "vertice", "runtimeExecutable": "/bin/sh", "runtimeArgs": ["-c", "cd /private/tmp/claude-501/s/479697327259/scratchpad/site && exec python3 -m http.server 8650"], "port": 8650 }
+  ]
+}
